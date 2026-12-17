@@ -1,0 +1,21 @@
+{
+  "name": "selvas-pin-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "cross-env NODE_OPTIONS=--max-http-header-size=1048576 next dev",
+    "build": "next build",
+    "start": "cross-env NODE_OPTIONS=--max-http-header-size=1048576 next start",
+    "test": "node --test --test-concurrency=1 test/api.test.mjs"
+  },
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
