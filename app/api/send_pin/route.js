@@ -4,8 +4,8 @@ import { UpstreamError, buildOtpBody, checkUserProfile, sendOtp } from '@/lib/se
 
 export const dynamic = 'force-dynamic';
 
-const PREPAID = 1;
-const POSTPAID = 2;
+const PREPAID = 2;
+const POSTPAID = 1;
 
 export async function GET(request) {
   const { params, authorization, error } = readInput(request, BASE_FIELDS);
